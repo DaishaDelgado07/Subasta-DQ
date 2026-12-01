@@ -1,0 +1,12 @@
+{
+  "name": "proyecto-final-subasta-ganadera-dq",
+  "version": "1.0.0",
+  "description": "Proyecto Final INF 122 - Subasta Ganadera DQ con Express, Vue.js 3 y Git/GitHub",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
