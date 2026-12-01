@@ -7,8 +7,7 @@ const PORT = process.env.PORT || 3000;
 // Middlewares para JSON, formularios y archivos estáticos en public/
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-app.use(express.static(path.join(__dirname, 'public')));
-
+app.use(express.static(__dirname));
 // Productos adicionales de Subasta Ganadera DQ cargados dinámicamente en menu.html
 const subastasAdicionales = [
   {
@@ -16,28 +15,28 @@ const subastasAdicionales = [
     nombre: 'Ganado Caprino',
     descripcion: 'Diferentes razas de cabras seleccionadas para productores y criadores. Estado: Subasta activa.',
     precio: 450.00,
-    imagen: 'imagenes/cabra.jpg'
+    imagen: 'imagenes/cabra.jpeg'
   },
   {
     id: 3,
     nombre: 'Caballos',
     descripcion: 'Caballos seleccionados para trabajo de campo, reproducción y actividades especiales. Estado: Próximamente.',
     precio: 2800.00,
-    imagen: 'imagenes/caballo.jpg'
+    imagen: 'imagenes/caballo.jpeg'
   },
   {
     id: 4,
     nombre: 'Carneros',
     descripcion: 'Ejemplares de alta calidad genética disponibles para fortalecer la producción ganadera. Estado: Subasta activa.',
     precio: 380.00,
-    imagen: 'imagenes/carnero.jpg'
+    imagen: 'imagenes/crapino.jpeg'
   },
   {
     id: 5,
     nombre: 'Toro Reproductor Brahman',
     descripcion: 'Ejemplar puro de 30 meses, peso 680 kg y fertilidad comprobada para cría. Estado: Subasta activa.',
     precio: 3500.00,
-    imagen: 'imagenes/toro-brahman.jpg'
+    imagen: 'imagenes/brahaman.jpeg'
   },
   {
     id: 6,
@@ -55,7 +54,7 @@ const catalogoCompleto = [
     nombre: 'Ganado Bovino',
     descripcion: 'Ejemplares seleccionados de excelente genética para producción y reproducción. Estado: Subasta activa.',
     precio: 1950.00,
-    imagen: 'imagenes/vaca.jpg'
+    imagen: 'imagenes/vaca.jpeg'
   },
   ...subastasAdicionales
 ];
